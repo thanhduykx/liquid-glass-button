@@ -346,3 +346,11 @@ Tested across Chrome 130, Edge 130, Firefox 132, and Safari 18:
 
 This project is licensed under the [MIT License](LICENSE) © 2026 **Dương Thành Thanh Duy**.
 Apple, iOS, and visionOS are trademarks of Apple Inc., registered in the U.S. and other countries.
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
