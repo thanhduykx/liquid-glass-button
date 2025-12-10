@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 import { useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { LiquidGlassButton } from './LiquidGlassButton'
 import type { GlassOpticsConfig, RGB } from '../core/types'

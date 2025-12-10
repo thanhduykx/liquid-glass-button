@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 import { forwardRef, useEffect, useRef, useState, type CSSProperties } from 'react'
 import type { LiquidGlassButtonProps } from '../core/types'
 import { LiquidGlassController } from '../core/observer'
