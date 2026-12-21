@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 import { createButtonGlassRenderer, type ButtonGlassRenderer } from './renderer'
 import { createButtonPaintReader, cssColor } from './paint'
 import { stepSpring, stepLiquidPhysics, createLiquidFluidState } from './physics'

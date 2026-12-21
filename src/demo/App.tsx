@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 import { useState, useEffect, useRef } from 'react'
 import { LiquidGlassButton } from '../components/LiquidGlassButton'
 import { LiquidGlassToggle } from '../components/LiquidGlassToggle'
